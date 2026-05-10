@@ -1,0 +1,5 @@
+# ninja log v7
+22	6498	8001219001792883	CMakeFiles/bench_invert.dir/bench/bench_invert.cpp.obj	828d11b40f8f198d
+6502	7282	8001219066593613	bench_invert.exe	4fd23fe81807d538
+24	1190	8001253704683750	CMakeFiles/bench_invert.dir/bench/bench_invert.cpp.obj	828d11b40f8f198d
+1190	2722	8001253716340144	bench_invert.exe	4fd23fe81807d538

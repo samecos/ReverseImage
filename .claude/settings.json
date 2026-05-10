@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir c:\\\\code\\\\ReverseImage /A)",
+      "PowerShell($tools = @\\('cl','cmake','g++','python','python3','pkg-config','vcpkg'\\); foreach \\($t in $tools\\) { $p = \\(Get-Command $t -ErrorAction SilentlyContinue\\).Source; \"$t : $p\" })",
+      "PowerShell(& \"C:\\\\msys64\\\\ucrt64\\\\bin\\\\pkg-config.exe\" --modversion opencv4 2>&1)",
+      "PowerShell(& \"C:\\\\msys64\\\\ucrt64\\\\bin\\\\pkg-config.exe\" --cflags --libs opencv4 2>&1)",
+      "PowerShell(& \"C:\\\\Python314\\\\python.exe\" -c \"import cv2; print\\('cv2', cv2.__version__\\); print\\('threads', cv2.getNumThreads\\(\\)\\); print\\('opt', cv2.useOptimized\\(\\)\\)\" 2>&1)",
+      "Read(//c/msys64/ucrt64/bin/**)",
+      "Bash(\"C:/msys64/ucrt64/bin/g++.exe\" --version)",
+      "Bash(\"C:/msys64/ucrt64/bin/pkg-config.exe\" --cflags --libs opencv4)",
+      "Bash(\"C:/msys64/ucrt64/bin/pkg-config.exe\" --modversion opencv4)",
+      "Bash(where cmake *)",
+      "Bash(cmake --version)",
+      "Bash(where ninja *)",
+      "Bash(where mingw32-make *)",
+      "Bash(\"C:/msys64/ucrt64/bin/mingw32-make.exe\" --version)",
+      "PowerShell(\"Test path: \" + \\(Test-Path \"c:\\\\code\\\\ReverseImage\"\\); \"Items: \"; Get-ChildItem -Path \"c:\\\\code\\\\ReverseImage\" -Recurse -Force | ForEach-Object { $_.FullName } | Out-String)",
+      "PowerShell($env:PATH = \"C:\\\\msys64\\\\ucrt64\\\\bin;\" + $env:PATH; cmake -S \"c:\\\\code\\\\ReverseImage\" -B \"c:\\\\code\\\\ReverseImage\\\\build\" -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_C_COMPILER=\"C:/msys64/ucrt64/bin/gcc.exe\" -DCMAKE_CXX_COMPILER=\"C:/msys64/ucrt64/bin/g++.exe\" -DCMAKE_PREFIX_PATH=\"C:/msys64/ucrt64\" 2>&1 | Out-String)",
+      "PowerShell($env:PATH = \"C:\\\\msys64\\\\ucrt64\\\\bin;\" + $env:PATH; cmake --build \"c:\\\\code\\\\ReverseImage\\\\build\" --config Release -j 2>&1 | Out-String)",
+      "PowerShell($env:PATH = \"C:\\\\msys64\\\\ucrt64\\\\bin;\" + $env:PATH; & \"c:\\\\code\\\\ReverseImage\\\\build\\\\bench_invert.exe\" 2>&1 | Out-String)",
+      "PowerShell($env:PATH = \"C:\\\\msys64\\\\ucrt64\\\\bin;\" + $env:PATH; & \"C:\\\\msys64\\\\ucrt64\\\\bin\\\\g++.exe\" -std=c++17 -O2 c:\\\\code\\\\ReverseImage\\\\bench\\\\opencv_info.cpp -o c:\\\\code\\\\ReverseImage\\\\build\\\\opencv_info.exe $\\(& \"C:\\\\msys64\\\\ucrt64\\\\bin\\\\pkg-config.exe\" --cflags --libs opencv4\\) 2>&1 | Out-String)",
+      "Bash(export PATH=\"/c/msys64/ucrt64/bin:$PATH\")",
+      "Bash(./build/opencv_info.exe)",
+      "Bash(./build/probe_hflip.exe)",
+      "Bash(cmake --build build -j)",
+      "Bash(./build/bench_invert.exe)",
+      "PowerShell(C:/msys64/ucrt64/bin/g++.exe -std=c++17 -O3 -march=native -fno-trapping-math -I./include test_image.cpp -o build/test_image.exe $\\(C:/msys64/ucrt64/bin/pkg-config.exe --cflags --libs opencv4\\) 2>&1)",
+      "Bash(./build/test_image.exe)",
+      "PowerShell($env:Path = \"C:\\\\msys64\\\\ucrt64\\\\bin;$env:Path\"; .\\\\build\\\\test_image.exe)",
+      "PowerShell($env:Path = \"C:\\\\msys64\\\\ucrt64\\\\bin;$env:Path\"; .\\\\build\\\\verify_outputs.exe)",
+      "PowerShell($env:Path = \"C:\\\\msys64\\\\ucrt64\\\\bin;$env:Path\"; .\\\\build\\\\debug_simd.exe)",
+      "PowerShell($env:Path = \"C:\\\\msys64\\\\ucrt64\\\\bin;$env:Path\"; .\\\\build\\\\test_image.exe; .\\\\build\\\\verify_outputs.exe)",
+      "PowerShell($env:Path = \"C:\\\\msys64\\\\ucrt64\\\\bin;$env:Path\"; .\\\\build\\\\debug_180_outplace.exe)",
+      "PowerShell($env:Path = \"C:\\\\msys64\\\\ucrt64\\\\bin;$env:Path\"; .\\\\build\\\\debug_png_roundtrip.exe)"
+    ]
+  }
+}

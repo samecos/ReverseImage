@@ -1,0 +1,3 @@
+C:/code/ReverseImage/build/CMakeFiles/bench_invert.dir
+C:/code/ReverseImage/build/CMakeFiles/edit_cache.dir
+C:/code/ReverseImage/build/CMakeFiles/rebuild_cache.dir

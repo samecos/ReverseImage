@@ -1,0 +1,5 @@
+# ninja log v7
+1	71	8001218765673424	CMakeFiles/foo.dir/foo.cpp.obj	290e7585888ccbbc
+4	78	8001218765709025	CMakeFiles/boo.dir/main.cpp.obj	8bbbb7f1dc1b2d81
+71	491	8001218766386670	libfoo.a	6cb15cdfea71aa95
+491	2172	8001218770575802	boo.exe	e4159bdafcc73d9e
